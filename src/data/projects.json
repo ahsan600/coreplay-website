@@ -228,5 +228,37 @@
       "**Tasks, categories & settings:** Stored on your device with on-device preferences. Delete individual tasks, empty the Trash, use **Reset App Data** in Settings, or clear the app's storage in Android settings.",
       "**Backups:** Backup files you export are stored wherever you save or share them."
     ]
+  },
+  {
+    "name": "Brick Mania: Ball Breaker",
+    "url": "brick-mania",
+    "packageName": "com.coreplay.brick.mania",
+    "aliases": ["brick-mania-ball-breaker", "brickmania", "ball-breaker", "brick-breaker", "com.coreplay.brick.mania"],
+    "category": "Arcade Game",
+    "summary": "a brick breaker arcade game"
+  },
+  {
+    "name": "Knife Hit: Target Throw Game",
+    "url": "knife-hit",
+    "packageName": "com.coreplay.knife.throw",
+    "aliases": ["knife-hit-target-throw-game", "knifehit", "knife-game", "knife-spin", "knife-throw", "com.coreplay.knife.throw"],
+    "category": "Arcade Game",
+    "summary": "a knife throwing arcade game"
+  },
+  {
+    "name": "Sugar Lines: Candy Dot Connect",
+    "url": "sugar-lines",
+    "packageName": "com.coreplay.dots.connect",
+    "aliases": ["sugar-lines-candy-dot-connect", "sugarlines", "candy-dot-connect", "flow-free", "glow-link", "dots-connect", "com.coreplay.dots.connect"],
+    "category": "Puzzle Game",
+    "summary": "a dot-connecting line puzzle game"
+  },
+  {
+    "name": "Sudoku Burst: Classic Puzzle",
+    "url": "sudoku-burst",
+    "packageName": "com.coreplay.sudoku.blast",
+    "aliases": ["sudoku-burst-classic-puzzle", "sudokuburst", "sudoku-blast", "sudoku-blast-game", "com.coreplay.sudoku.blast"],
+    "category": "Puzzle Game",
+    "summary": "a classic sudoku number puzzle game"
   }
 ]
