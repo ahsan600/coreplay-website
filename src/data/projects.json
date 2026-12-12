@@ -260,5 +260,13 @@
     "aliases": ["sudoku-burst-classic-puzzle", "sudokuburst", "sudoku-blast", "sudoku-blast-game", "com.coreplay.sudoku.blast"],
     "category": "Puzzle Game",
     "summary": "a classic sudoku number puzzle game"
+  },
+  {
+    "name": "Penguin Sled Surfers: Slide 3D",
+    "url": "sled-surfers",
+    "packageName": "com.coreplay.sled.surfers",
+    "aliases": ["penguin-sled-surfers", "penguin-sled", "sled-surface", "com.coreplay.sled.surfers"],
+    "category": "Casual Game",
+    "summary": "a 3D snow sledding game"
   }
 ]

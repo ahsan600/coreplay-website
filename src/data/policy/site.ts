@@ -8,5 +8,5 @@ export const SITE = {
   devProfileUrl: "https://play.google.com/store/apps/dev?id=6807992577867877190",
   siteUrl: "https://coreplay-site.netlify.app",
   /** Bump this when the policy text (template.ts) or any app's data in projects.json changes. */
-  lastUpdated: "November 2026",
+  lastUpdated: "December 2026",
 } as const;
