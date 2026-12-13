@@ -268,5 +268,29 @@
     "aliases": ["penguin-sled-surfers", "penguin-sled", "sled-surface", "com.coreplay.sled.surfers"],
     "category": "Casual Game",
     "summary": "a 3D snow sledding game"
+  },
+  {
+    "name": "Color Roller Puzzle: 3D Game",
+    "url": "color-roller-puzzle",
+    "packageName": "com.coreplay.color.roller.puzzle",
+    "aliases": ["color-roller-puzzle-3d-game", "color-roller", "unroll-art", "color-roll", "com.coreplay.color.roller.puzzle"],
+    "category": "Puzzle Game",
+    "summary": "a 3D color roll layering puzzle game"
+  },
+  {
+    "name": "Paint Roll Maze: Ball Game 3D",
+    "url": "paint-roll-maze",
+    "packageName": "com.coreplay.paint.roll.maze",
+    "aliases": ["paint-roll-maze-ball-game-3d", "paint-maze", "amaze-puzzle", "com.coreplay.paint.roll.maze"],
+    "category": "Puzzle Game",
+    "summary": "a 3D ball maze painting puzzle game"
+  },
+  {
+    "name": "Stack Ball Game: Helix Smash",
+    "url": "stack-ball-game",
+    "packageName": "com.coreplay.stack.ball.game",
+    "aliases": ["stack-ball-game-helix-smash", "stack-ball", "stack-smash", "com.coreplay.stack.ball.game"],
+    "category": "Casual Game",
+    "summary": "a 3D helix tower ball smashing game"
   }
 ]
