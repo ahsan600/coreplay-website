@@ -292,5 +292,13 @@
     "aliases": ["stack-ball-game-helix-smash", "stack-ball", "stack-smash", "com.coreplay.stack.ball.game"],
     "category": "Casual Game",
     "summary": "a 3D helix tower ball smashing game"
+  },
+  {
+    "name": "Roll the Block: 3D Hole Puzzle",
+    "url": "roll-the-block",
+    "packageName": "com.coreplay.roll.the.block",
+    "aliases": ["roll-the-block-3d-hole-puzzle", "block-hole", "roll-block", "com.coreplay.roll.the.block"],
+    "category": "Puzzle Game",
+    "summary": "a 3D rolling block and hole puzzle game"
   }
 ]
