@@ -300,5 +300,13 @@
     "aliases": ["roll-the-block-3d-hole-puzzle", "block-hole", "roll-block", "com.coreplay.roll.the.block"],
     "category": "Puzzle Game",
     "summary": "a 3D rolling block and hole puzzle game"
+  },
+  {
+    "name": "Swallow City Hole Game Offline",
+    "url": "swallow-city",
+    "packageName": "com.coreplay.hole.city",
+    "aliases": ["swallow-city-hole-game-offline", "hole-city", "city-gulp", "com.coreplay.hole.city"],
+    "category": "Casual Game",
+    "summary": "a 3D city eating hole game"
   }
 ]
