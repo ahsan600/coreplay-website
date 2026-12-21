@@ -308,5 +308,13 @@
     "aliases": ["swallow-city-hole-game-offline", "hole-city", "city-gulp", "com.coreplay.hole.city"],
     "category": "Casual Game",
     "summary": "a 3D city eating hole game"
+  },
+  {
+    "name": "Mini Mart Tycoon Offline Game",
+    "url": "mini-mart-tycoon",
+    "packageName": "com.coreplay.mini.mart.tycoon",
+    "aliases": ["mini-mart-tycoon-offline-game", "mini-mart", "super-mart", "super-mart-3d", "com.coreplay.mini.mart.tycoon"],
+    "category": "Simulation Game",
+    "summary": "a 3D mini mart management game"
   }
 ]
