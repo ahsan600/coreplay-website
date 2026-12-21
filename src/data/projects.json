@@ -316,5 +316,13 @@
     "aliases": ["mini-mart-tycoon-offline-game", "mini-mart", "super-mart", "super-mart-3d", "com.coreplay.mini.mart.tycoon"],
     "category": "Simulation Game",
     "summary": "a 3D mini mart management game"
+  },
+  {
+    "name": "Gate Troopers: Zombie Shooter",
+    "url": "gate-troopers",
+    "packageName": "com.coreplay.gatesquad",
+    "aliases": ["gate-troopers-zombie-shooter", "gatetroopers", "gate-squad", "gate-squad-3d", "gatesquad", "com.coreplay.gatesquad", "com.coreplay.gatesquad.game"],
+    "category": "Action Game",
+    "summary": "a 3D zombie shooter crowd game"
   }
 ]
