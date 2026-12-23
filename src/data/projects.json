@@ -332,5 +332,13 @@
     "aliases": ["slide-riders-water-park-game", "slideriders", "aqua-park", "com.coreplay.slideriders"],
     "category": "Casual Game",
     "summary": "a 3D water slide racing game"
+  },
+  {
+    "name": "Moto Bam: Dirt Bike Stunt Game",
+    "url": "moto-bam",
+    "packageName": "com.coreplay.motobam",
+    "aliases": ["moto-bam-dirt-bike-stunt-game", "motobam", "bike-stunt", "com.coreplay.motobam"],
+    "category": "Racing Game",
+    "summary": "a dirt bike stunt racing game"
   }
 ]
