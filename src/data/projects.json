@@ -340,5 +340,17 @@
     "aliases": ["moto-bam-dirt-bike-stunt-game", "motobam", "bike-stunt", "com.coreplay.motobam"],
     "category": "Racing Game",
     "summary": "a dirt bike stunt racing game"
+  },
+  {
+    "name": "Tidy Tabby: Room Sorting Games",
+    "url": "tidy-tabby",
+    "packageName": "com.coreplay.tidytabby",
+    "aliases": ["tidy-tabby-room-sorting-games", "tidytabby", "tidy-room", "tidy-pop", "com.coreplay.tidytabby"],
+    "category": "Puzzle Game",
+    "summary": "a room sorting puzzle game",
+    "storage": [
+      "**Game progress & settings:** Your level, coins, helpers, furniture, photo album and settings (sound, music, vibration, graphics) are saved on your device with on-device preferences. Use **Settings > Reset progress** in the game, or clear the app's storage in Android settings, to delete them.",
+      "**Nickname:** You can type a nickname and pick a picture for your profile in the game. This is optional, stays on your device and is never sent to us."
+    ]
   }
 ]
